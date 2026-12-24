@@ -1,0 +1,15 @@
+{
+  "name": "知库｜我的个人知识库",
+  "short_name": "知库",
+  "description": "整理课程研究、新闻写作、创作项目与个人方法的可搜索知识库。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0064E6",
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
