@@ -1,4 +1,4 @@
-const CACHE = 'personal-kb-static-v2'
+const CACHE = 'personal-kb-static-v3'
 self.addEventListener('install', () => self.skipWaiting())
 self.addEventListener('activate', (event) => {
   event.waitUntil(
